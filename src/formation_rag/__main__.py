@@ -1,5 +1,3 @@
-"""Command line: python -m formation_rag "Combien coûte la formation Docker ?" """
-
 import sys
 
 from formation_rag.assistant import Assistant

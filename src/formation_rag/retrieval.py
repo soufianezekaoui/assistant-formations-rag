@@ -1,5 +1,3 @@
-"""Search the chunks: BM25 keywords, optional local embeddings, or both combined."""
-
 import difflib
 import math
 import re

@@ -1,5 +1,3 @@
-"""Split courses into chunks, one per section, each carrying its course title."""
-
 import re
 from dataclasses import dataclass
 

@@ -1,8 +1,3 @@
-"""Measure search quality and refusals on questions with known answers.
-
-Usage: python evaluation/evaluate.py [--dense] [--verbose]
-"""
-
 import argparse
 import json
 from pathlib import Path
