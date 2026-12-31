@@ -15,7 +15,7 @@ dependencies = [
     "snowballstemmer>=2.2",   # French stemming
     "openai>=1.40",           # client for any OpenAI-compatible LLM (Ollama, ...)
     "python-dotenv>=1.0",     # .env loading
-    "streamlit>=1.36",        # web interface
+    "streamlit>=1.50",        # web interface
 ]
 
 [project.optional-dependencies]

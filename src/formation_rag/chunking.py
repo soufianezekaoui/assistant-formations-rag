@@ -55,7 +55,7 @@ def build_overview(courses: list[Course]) -> Chunk:
 def chunk_courses(courses: list[Course], max_chars: int = MAX_CHARS) -> list[Chunk]:
     chunks = [build_overview(courses)]
     for course in courses:
-        facts = "\n".join(f"{key} : {value}" for key, value in course.facts.items())
+        facts = "\n".join(f"- {key} : {value}" for key, value in course.facts.items())
         for section, text in {FACTS_SECTION: facts, **course.sections}.items():
             for part in split_text(text, max_chars):
                 chunks.append(Chunk(course.id, course.title, section, part))
