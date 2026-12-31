@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
     "beautifulsoup4>=4.12",   # HTML parsing
     "rank-bm25>=0.2.2",       # keyword search
-    "scikit-learn>=1.4",      # character n-gram TF-IDF
+    "numpy>=1.26",
     "snowballstemmer>=2.2",   # French stemming
     "openai>=1.40",           # client for any OpenAI-compatible LLM (Ollama, ...)
     "python-dotenv>=1.0",     # .env loading

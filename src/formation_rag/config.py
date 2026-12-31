@@ -15,7 +15,7 @@ class Settings:
     llm_base_url: str = ""
     llm_model: str = "mistral"
     llm_api_key: str = field(default="", repr=False)  # never printed
-    retriever: str = "hybrid"
+    retriever: str = "bm25"
     top_k: int = 4
 
 
@@ -25,6 +25,6 @@ def load_settings() -> Settings:
         llm_base_url=os.getenv("LLM_BASE_URL", "").strip(),
         llm_model=os.getenv("LLM_MODEL", "").strip() or "mistral",
         llm_api_key=os.getenv("LLM_API_KEY", "").strip(),
-        retriever=os.getenv("RETRIEVER", "").strip() or "hybrid",
+        retriever=os.getenv("RETRIEVER", "").strip() or "bm25",
         top_k=int(os.getenv("TOP_K", "").strip() or 4),
     )
