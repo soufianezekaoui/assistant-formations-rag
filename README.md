@@ -36,6 +36,18 @@ ollama pull mistral
 cp .env.example .env             # Windows: copy .env.example .env
 ```
 
+### Run with Docker
+
+```bash
+docker compose up --build
+```
+
+Then open http://localhost:8501. To add a local LLM (Mistral on Ollama):
+
+```bash
+docker compose -f compose.yaml -f compose.llm.yaml up --build
+```
+
 In `.env`, set `LLM_BASE_URL=http://localhost:11434/v1`. Any service compatible with the OpenAI API works. Git ignores the `.env` file, so **no key is published**.
 
 ## Architecture
