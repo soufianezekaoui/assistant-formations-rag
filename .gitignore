@@ -1,17 +1,60 @@
-# Secrets
+# Secrets: never commit keys, tokens or passwords
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+*.pem
+*.key
 
-# Python
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Python cache and builds
 __pycache__/
+*.py[cod]
 *.egg-info/
-.pytest_cache/
-.ruff_cache/
+*.egg
 build/
 dist/
+pip-wheel-metadata/
 
-# OS
+# Tests, coverage and linters
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Downloaded models and local indexes
+.cache/
+fastembed_cache/
+.fastembed_cache/
+models/
+*.onnx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Editors (the shared VS Code settings are kept)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Operating systems
 .DS_Store
+Thumbs.db
+desktop.ini
