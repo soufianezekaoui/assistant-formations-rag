@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    image: formation-rag
+    ports:
+      - "127.0.0.1:8501:8501" # reachable from this computer only
+    environment:
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-mistral}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      TOP_K: ${TOP_K:-4}
+      RETRIEVER: bm25 # embeddings are not installed in the image
+    restart: unless-stopped
