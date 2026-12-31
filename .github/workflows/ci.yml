@@ -25,3 +25,11 @@ jobs:
       - run: ruff format --check .
       - run: pytest
       - run: python evaluation/evaluate.py
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build --detach --wait --wait-timeout 120
+      - run: docker compose exec -T app python -m formation_rag "Combien coûte la formation Docker ?"
+      - run: docker compose -f compose.yaml -f compose.llm.yaml config --quiet
